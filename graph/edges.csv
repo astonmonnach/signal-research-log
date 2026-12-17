@@ -1,0 +1,319 @@
+date,a,b,type,detail,source
+2026-10-08,VTRS,PCRX,merger,Viatris buying Pacira: $36.50 cash tender,https://www.sec.gov/Archives/edgar/data/1396814/000110465926114571/tm2627240d2_8k.htm
+2026-10-08,ON,SYNA,merger,onsemi buying Synaptics: $123.00 cash,https://www.sec.gov/Archives/edgar/data/817720/000114036126039142/0001140361-26-039142-index.html
+2026-10-08,CPRT,ACVA,merger,"Copart buying ACV Auctions: $10.50 cash tender, expires 15 Oct",https://www.sec.gov/Archives/edgar/data/1637873/000119312526417451/d181465dsctota.htm
+2026-10-05,co:Schneider Electric (SBGSY),PTC,merger,Schneider buying PTC: $205 cash,https://www.sec.gov/Archives/edgar/data/857005/000119312526413124/d174191d8k.htm
+2026-10-05,CHRW,RXO,merger,C.H. Robinson buying RXO: $17.25 cash + 0.0856 CHRW shares,https://www.sec.gov/Archives/edgar/data/1043277/000119312526413203/d115124d8k.htm
+2026-10-07,co:Prysmian (PRY.MI),ATKR,merger,Prysmian buying Atkore: $95 cash; vote passed 7 Oct,https://www.sec.gov/Archives/edgar/data/1666138/000166613826000037/atkr-20261007.htm
+2026-10-08,IRT,CSR,merger,IRT buying Centerspace: 3.800 IRT shares each; votes 10 Nov,https://www.sec.gov/Archives/edgar/data/798359/0001140361-26-038922-index.htm
+2026-10-09,BSVN,co:Century (private bank),merger,Bank7 buying Century; closing about 1 Nov,https://www.sec.gov/Archives/edgar/data/1746129/000114036126039264/ef20083587_8k.htm
+2026-10-08,CRGY,DVN,asset_deal,Crescent Energy buying Devon's Eagle Ford assets,"scans/2026-10-08.md (Business Wire release, 8 Oct 2026)"
+2026-10-09,MSGS,MSGR,spin_off,"Rangers spin-off: 1 MSGR per 2 MSGS, effective 26 Oct; MSGS becomes MSGK",https://www.sec.gov/Archives/edgar/data/2132873/000119312526419170/d122415dex991.htm
+2026-10-07,MDT,MMED,spin_off,"MiniMed split-off by exchange offer; expired 9 Oct, ratio 4.5939",https://www.sec.gov/Archives/edgar/data/1613103/000162828026065402/a425-finalexchangeratio108.htm
+2026-10-01,CTVA,VYLR,spin_off,"1 VYLR per CTVA share, 1 Oct 2026",ledger/corporate_actions.csv
+2026-10-02,MOD,THRM,spin_off,"Modine RMT: 0.44619 THRM per MOD share, 2 Oct 2026",ledger/corporate_actions.csv
+2026-10-09,MSGR,MSGE,counterparty,the Rangers play at The Garden under an arena licence from MSG Entertainment,https://www.sec.gov/Archives/edgar/data/2132873/000119312526419170/d122415dex991.htm
+2026-10-09,MSGR,co:MSG Networks,counterparty,local TV rights: fee cut 18% from Jan 2025; deal ends after 2028-29,https://www.sec.gov/Archives/edgar/data/2132873/000119312526419170/d122415dex991.htm
+2026-10-02,fund:Erez Asset Management,ESRT,holder_13d,"13D group holds 10.0M shares (5.8%), asks for a strategic review",https://www.sec.gov/Archives/edgar/data/1541401/0000902664-26-004065-index.htm
+2026-10-09,fund:Blantyre Capital,NCMI,holder_13d,28.9% holder from the restructuring; board designation rights,https://www.sec.gov/Archives/edgar/data/1377630/000119312526419074/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-09-25,office:SP8000 (DLA stockpile),MTUS,awarded_by,"$995M HF-1 steel IDIQ, 25 Sep 2026",https://www.war.gov/News/Contracts/Contract/Article/4612013/contracts-for-sept-25-2026/
+2026-09-25,office:SP8000 (DLA stockpile),ELMT,awarded_by,"$35.6M contract, same office, same day",https://www.war.gov/News/Contracts/Contract/Article/4612013/contracts-for-sept-25-2026/
+2026-09-11,office:W519TC (Army),OLN,awarded_by,"$788M ammunition IDIQ, 11 Sep 2026",https://www.war.gov/News/Contracts/Contract/Article/4599224/contracts-for-sept-11-2026/
+2026-10-05,RXO,HUBG,peer_named,rival freight broker; fell 5.6% on the RXO deal,research/daily/2026-10-06.md
+2026-10-05,RXO,JBHT,peer_named,rival freight broker; fell 3.3% on the RXO deal,research/daily/2026-10-06.md
+2026-10-05,RXO,LSTR,peer_named,rival freight broker; fell 2.1% on the RXO deal,research/daily/2026-10-06.md
+2026-10-05,RXO,XPO,peer_named,rival freight broker; fell 1.1% on the RXO deal,research/daily/2026-10-06.md
+2026-10-08,ESRT,SLG,peer_named,New York office landlord; peer in the 13D comparison,research/daily/2026-10-08.md
+2026-10-08,ESRT,VNO,peer_named,New York office landlord; peer in the 13D comparison,research/daily/2026-10-08.md
+2026-10-08,ESRT,BXP,peer_named,office landlord; peer in the 13D comparison,research/daily/2026-10-08.md
+2026-10-10,ALGM,TXN,peer_named,"competes in Hall-effect and current sensors, motor drivers","IBKR company connections (pulled 2026-10-10; a data provider's summary, not a filing)"
+2026-10-10,ALGM,NXPI,peer_named,competes in automotive magnetic sensors and motor control,"IBKR company connections (pulled 2026-10-10; a data provider's summary, not a filing)"
+2026-10-10,ALGM,ON,peer_named,competes in automotive and industrial power management,"IBKR company connections (pulled 2026-10-10; a data provider's summary, not a filing)"
+2026-10-10,ALGM,DIOD,peer_named,"competes in Hall-effect sensors, motor drivers, power ICs","IBKR company connections (pulled 2026-10-10; a data provider's summary, not a filing)"
+2026-10-10,ALGM,ADI,peer_named,competes in power management and sensing,"IBKR company connections (pulled 2026-10-10; a data provider's summary, not a filing)"
+2026-10-10,ALGM,MPWR,peer_named,competes in power ICs for automotive and data centres,"IBKR company connections (pulled 2026-10-10; a data provider's summary, not a filing)"
+2026-10-10,ALGM,theme:Data Center Power,same_theme,IBKR theme membership,"IBKR company connections (pulled 2026-10-10; a data provider's summary, not a filing)"
+2026-10-10,ALGM,theme:Automotive Sensors,same_theme,IBKR theme membership,"IBKR company connections (pulled 2026-10-10; a data provider's summary, not a filing)"
+2026-10-10,ON,theme:Automotive Sensors,same_theme,IBKR theme membership (intelligent sensing group),"IBKR company connections (pulled 2026-10-10; a data provider's summary, not a filing)"
+2026-10-06,HESM,CVX,asset_deal,Hess Midstream buying Chevron's DJ Basin gathering assets and the general partner; Chevron hands back its 38% stake for cancellation; $200M cash; close expected by year-end 2026,https://www.sec.gov/Archives/edgar/data/1789832/000119312526418053/0001193125-26-418053-index.htm
+2026-10-08,fund:KCGI (AUT Holdings),PUSA,counterparty,"holds 27,487,342 shares (16.77%, passive 13G) from the 1 Oct merger; paid $90,000 of stock a quarter under an advisory agreement",https://www.sec.gov/Archives/edgar/data/2009312/000110465926114548/0001104659-26-114548-index.htm
+2026-06-11,PUSA,UMAC,counterparty,"Unusual Machines subscribed for 14,305 Legacy Powerus pre-funded warrants for $30.0M (11 Jun 2026)",https://www.sec.gov/Archives/edgar/data/2009312/000149315226041764/0001493152-26-041764-index.htm
+2026-10-11,SKYA,FWDI,counterparty,"Forward Industries' unsolicited proposal of 0.306 FWDI shares per SkyAI share, rejected by SkyAI's board on 11 Oct 2026",https://www.globenewswire.com/news-release/2026/10/12/3378548/0/en/skyai-announces-intention-to-commence-cash-tender-offer-to-purchase-common-stock-and-pre-funded-warrants-at-3-00-per-share-pre-funded-warrant.html
+2026-10-08,fund:Karnavati Holdings (Nirma),FEAM,holder_13d,"6,144,182 shares (12.4%) received as payment in the Searles Valley Minerals asset purchase; resale registration due within 105 days of closing",https://www.sec.gov/Archives/edgar/data/1888654/000110465926114703/0001104659-26-114703-index.htm
+2026-10-08,ASPI,NDRA,holder_13d,"ASP Isotopes (through LHE LNG Holdings) holds 15.1% of ENDRA; ASPI is the holder, not the target",https://www.sec.gov/Archives/edgar/data/1921865/000147793226006128/0001477932-26-006128-index.htm
+2026-10-08,WKEY,SAIQ,subsidiary,WISeQey Corp. holds 88.5% of WISeSat.Space Holdings after the 1 Oct business combination,https://www.sec.gov/Archives/edgar/data/2101411/000121390026108089/0001213900-26-108089-index.htm
+2026-10-08,fund:Elliott Investment Management,SDRL,holder_13d,"4.9% of shares plus swaps on 6.8%; sold 534,471 shares in the market from 22 Sep to 8 Oct 2026",https://www.sec.gov/Archives/edgar/data/1737706/000091957426006770/0000919574-26-006770-index.htm
+2026-10-08,fund:Famatown Finance,INSW,holder_13d,"13.54% holder; sold 445,290 shares in the market from 18 Sep to 8 Oct 2026",https://www.sec.gov/Archives/edgar/data/1679049/000091957426006769/0000919574-26-006769-index.htm
+2026-10-12,BORR,VAL,peer_named,offshore drilling contractor; peer in the 12 Oct insider-buying comparison,research/daily/2026-10-12.md
+2026-10-12,BORR,NE,peer_named,offshore drilling contractor; peer in the 12 Oct insider-buying comparison,research/daily/2026-10-12.md
+2026-10-12,BORR,RIG,peer_named,offshore drilling contractor; peer in the 12 Oct insider-buying comparison,research/daily/2026-10-12.md
+2026-10-12,BORR,SDRL,peer_named,offshore drilling contractor; peer in the 12 Oct insider-buying comparison,research/daily/2026-10-12.md
+2026-10-13,BMBL,co:Ithaca Holdings,merger,Ithaca Holdco buys Bumble for $6.05 cash a share; agreement signed 12 Oct 2026; approved by written consent,https://www.sec.gov/Archives/edgar/data/1830043/000095010326015480/dp254907_8k.htm
+2026-10-13,co:Ithaca Holdings,fund:Greenoaks,counterparty,Greenoaks Prime Radiant LP signed the equity commitment letter for the Bumble deal,https://www.sec.gov/Archives/edgar/data/1830043/000095010326015480/dp254907_8k.htm
+2026-10-13,BMBL,BX,counterparty,Blackstone is a principal stockholder; with the founder it approved the Ithaca merger by written consent,https://www.sec.gov/Archives/edgar/data/1830043/000095010326015480/dp254907_8k.htm
+2026-10-14,PED,fund:Juniper Capital (Edward Geiser),merger,"Juniper funds hold 6,861,564 PED shares (51.6%) from the Oct 2025 merger; registered for resale, effective 8 Sep 2026; Geiser is a PED director",https://www.sec.gov/Archives/edgar/data/1141197/000165495426008226/0001654954-26-008226-index.htm
+2026-10-14,PED,fund:SGK 2018 Revocable Trust (Simon Kukes),holder_13d,"34.2% with Kukes; bought 147,070 shares at $13.00 in a market transaction on 8 Oct 2026",https://www.sec.gov/Archives/edgar/data/1141197/000165495426008906/0001654954-26-008906-index.htm
+2026-10-14,PED,AMPY,peer_named,small oil producer; peer in the 14 Oct insider-buy comparison,research/daily/2026-10-14.md
+2026-10-14,PED,GRNT,peer_named,small oil producer; peer in the 14 Oct insider-buy comparison,research/daily/2026-10-14.md
+2026-10-14,TALO,fund:Control Empresarial (Slim family),holder_13d,17.8% after selling 8.94M shares on 8 to 13 Oct 2026 at $17.03 to $17.51 a share,https://www.sec.gov/Archives/edgar/data/1724965/000114036126039476/0001140361-26-039476-index.htm
+2026-10-14,TALO,WTI,peer_named,Gulf of Mexico oil producer; peer in the 14 Oct holder-selling comparison,research/daily/2026-10-14.md
+2026-10-14,TALO,KOS,peer_named,offshore oil producer; peer in the 14 Oct holder-selling comparison,research/daily/2026-10-14.md
+2026-10-14,LCII,PATK,merger,"all-stock merger, 1.2440 PATK shares per LCII share (signed 30 Jun 2026); DOJ second request received 9 Oct 2026",https://www.sec.gov/Archives/edgar/data/763744/000076374426000089/0000763744-26-000089-index.htm
+2026-10-14,LCII,THO,peer_named,RV maker; peer in the 14 Oct merger comparison,research/daily/2026-10-14.md
+2026-10-14,LCII,WGO,peer_named,RV maker; peer in the 14 Oct merger comparison,research/daily/2026-10-14.md
+2026-10-14,ITGR,KKR,merger,KKR affiliates buying Integer for $127 cash (agreement 2 Aug 2026); KKR holds 14.0% after equity swaps settled 5 Oct,https://www.sec.gov/Archives/edgar/data/1114483/000114036126039472/0001140361-26-039472-index.htm
+2026-10-14,UUUU,co:VAC (Ara VAC IE Aggregator),merger,Energy Fuels buying VAC; merger agreement amended 13 Oct 2026 for e-VAC's offtake dispute (customer gave termination notice 1 Jul 2026),https://www.sec.gov/Archives/edgar/data/1385849/000106299326005306/0001062993-26-005306-index.htm
+2026-10-14,BORR,fund:Drew Holdings (Tor Olav Troim),holder_13d,12.2%; bought 10.1M shares in the open market from 13 Aug to 9 Oct 2026; Troim is a director,https://www.sec.gov/Archives/edgar/data/1715497/000119312526420407/0001193125-26-420407-index.htm
+2026-10-14,AQST,ETON,counterparty,"US licence for Libervant: $10M upfront, up to $47.5M milestones, mid-teens royalty, 20-year exclusive supply",https://www.sec.gov/Archives/edgar/data/1398733/000139873326000056/aqst-20261013.htm
+2026-10-14,FCPT,DRI,counterparty,landlord of 66 Olive Garden and LongHorn sites; Oct 2027 leases extended about 5 years at +1.5% a year,https://www.sec.gov/Archives/edgar/data/1650132/000119312526421810/fcpt-ex99_1.htm
+2026-10-14,RIG,VAL,merger,15.235 RIG shares per VAL share; votes 24 Nov 2026; DOJ closed its review 30 Sep,https://www.sec.gov/Archives/edgar/data/314808/000114036126039488/0001140361-26-039488-index.htm
+2026-10-14,fund:Saba Capital,TCPC,holder_13d,"4,283,957 shares (5.11%); Item 4 names the NAV discount, liquidation and a manager change",https://www.sec.gov/Archives/edgar/data/1370755/000106299326005324/0001062993-26-005324-index.htm
+2026-10-14,co:Czechoslovak Group,MDA,holder_13d,"15,356,219 shares (9.5%), forward settled 13 Oct at CAD 42.69; Item 4 names potential acquirers and a sale",https://www.sec.gov/Archives/edgar/data/1857047/000121390026109200/0001213900-26-109200-index.htm
+2026-10-14,fund:Powell Anderson Capital,FSP,holder_13d,"7,067,763 shares (6.8%) bought at $0.31 to $0.48",https://www.sec.gov/Archives/edgar/data/1031316/000121465926012926/0001214659-26-012926-index.htm
+2026-10-14,co:American Family Mutual,BOW,merger,$34 cash going-private; majority-of-minority vote 13 Nov 2026,https://www.sec.gov/Archives/edgar/data/2002473/000114036126039513/0001140361-26-039513-index.htm
+2026-10-14,co:Curium,LNTH,merger,$102.50 cash plus a CVR of up to $12; holders approved 14 Oct; HSR period ends 21 Oct,https://www.sec.gov/Archives/edgar/data/1521036/000119312526421732/d183496d8k.htm
+2026-10-15,FOXA,ROKU,merger,"$96 cash plus 0.9693 FOXA per ROKU; Fox Class B approved 14 Oct, Roku holders 15 Oct",https://www.sec.gov/Archives/edgar/data/1428439/000114036126039632/ef20083760_8k.htm
+2026-10-14,NFG,co:NFG Integrated Upstream and Gathering,spin_off,"at least 80.1% to be distributed tax-free, expected 2H 2027",https://www.sec.gov/Archives/edgar/data/70145/000119312526420980/0001193125-26-420980-index.htm
+2026-10-14,FLEX,co:EPC Power,asset_deal,"$4.4B cash, closed 14 Oct; becomes part of Axiom",https://www.sec.gov/Archives/edgar/data/866374/000119312526421058/d147467d8k.htm
+2026-10-14,DSGR,"co:GradeEight (Winzer, FastServ)",asset_deal,about $145M for about $110M of sales; Q4 2026 close,https://www.sec.gov/Archives/edgar/data/703604/000119312526421808/0001193125-26-421808-index.htm
+2026-10-14,CMTL,GILT,asset_deal,Gilat buying most of Comtech's satellite business for $157.5M; pending,https://www.sec.gov/Archives/edgar/data/23197/000002319726000111/fy26q4ex991earningsrelease.htm
+2026-10-14,SKYX,co:Deako,merger,"closed 13 Oct: 25M shares in escrow, $4M cash, $8.5M secured note",https://www.sec.gov/Archives/edgar/data/1598981/000149315226046938/0001493152-26-046938-index.htm
+2026-10-15,co:GTCR,CCC,merger,$7.75 cash with Elliott; close expected Q1 2027,https://www.sec.gov/Archives/edgar/data/1818201/000119312526422320/d140608d8k.htm
+2026-10-15,fund:Elliott Investment Management,CCC,merger,co-buyer with GTCR at $7.75 cash,https://www.sec.gov/Archives/edgar/data/1818201/000119312526422320/d140608d8k.htm
+2026-10-15,co:Proofpoint (Thoma Bravo),VRNS,merger,$49.75 cash; close expected 1H 2027,https://www.sec.gov/Archives/edgar/data/1361113/000121390026109901/ea0308610-8k_varonis.htm
+2026-10-15,co:Penske Corporation,PAG,merger,$212 cash take-private with Mitsui; majority-of-disinterested vote,https://www.sec.gov/Archives/edgar/data/1019849/000114036126039664/ef20083688_ex99-1.htm
+2026-10-15,co:Mitsui & Co.,PAG,merger,co-buyer with Penske Corporation at $212 cash,https://www.sec.gov/Archives/edgar/data/1019849/000114036126039664/ef20083688_ex99-1.htm
+2026-10-15,fund:DFO Private Investments (Michael Dell),BWIN,merger,$32.50 cash with Sequence AI Holdings; Baldwin family rolls over,https://www.sec.gov/Archives/edgar/data/1781755/000114036126039669/0001140361-26-039669-index.htm
+2026-10-15,fund:H.I.G. Capital,MG,merger,"$20.35 cash; go-shop to 27 Oct: 121 parties contacted, 38 confidentiality agreements",https://www.sec.gov/Archives/edgar/data/1436126/000114036126039782/0001140361-26-039782-index.htm
+2026-10-15,fund:Third Point,SRTA,holder_13d,"5,126,511 shares (5.8%), cost about $4.77; asks for strategic alternatives including a sale",https://www.sec.gov/Archives/edgar/data/1779128/000089914026001108/0000899140-26-001108-index.htm
+2026-10-15,fund:Fairmount Funds,TCRT,holder_13d,19.99% (blocker) after the $100.2M Velaris reverse merger and financing,https://www.sec.gov/Archives/edgar/data/1107421/000168316826007898/0001683168-26-007898-index.htm
+2026-10-15,VG,GEV,counterparty,Power Frame Agreement: up to 16 power islands of 720 MW; about $17.2B if fully ordered,https://www.sec.gov/Archives/edgar/data/2007855/000200785526000081/vg-20261009.htm
+2026-10-15,VG,BKR,counterparty,Baker Hughes is party to the Power Frame Agreement,https://www.sec.gov/Archives/edgar/data/2007855/000200785526000081/vg-20261009.htm
+2026-10-15,FBIN,co:Inteplast Group,asset_deal,Fiberon decking sold for $160M cash after about $400M of write-downs,https://www.sec.gov/Archives/edgar/data/1519751/000119312526422895/fbin-20261015.htm
+2026-10-15,RXRX,SNY,counterparty,"Sanofi optioned a candidate, $10M milestone",https://www.sec.gov/Archives/edgar/data/1601830/000160183026000128/0001601830-26-000128-index.htm
+2026-10-15,IAM,RXRX,peer_named,Iambic's IPO prospectus lists Recursion as a peer; its CFO was Recursion's CFO,https://www.sec.gov/Archives/edgar/data/1997038/000119312526422865/0001193125-26-422865-index.htm
+2026-10-15,DFH,BZH,merger,$33.50 cash; Beazer holders approved 15 Oct,https://www.sec.gov/Archives/edgar/data/915840/000110465926116005/tm2622398d18_8k.htm
+2026-10-14,fund:Winklevoss Capital Fund,GEMI,counterparty,"7,142,857 Class A shares registered for resale",https://www.sec.gov/Archives/edgar/data/2055592/000110465926115766/tm2626033-6_424b7.htm
+2026-10-14,BMBL,fund:Beehive Holdings III (Whitney Wolfe Herd),holder_13d,14.7%; at least 10.9M shares roll into Oak Topco at closing,https://www.sec.gov/Archives/edgar/data/1830043/000110465926115924/0001104659-26-115924-index.htm
+2026-10-09,SKYA,fund:Bastion Trading (Wei Zhu),holder_13d,"13D filed 3 Sep; bought 44,000 at $1.7787 on 7 Oct",https://www.sec.gov/Archives/edgar/data/1737995/000092189526002475/0000921895-26-002475-index.htm
+2026-04-23,ELMT,co:Cantor Fitzgerald,counterparty,IPO lead underwriter; can release locked-up shares early,https://www.sec.gov/Archives/edgar/data/2101698/000121390026047144/0001213900-26-047144-index.htm
+2026-10-15,IMSR,NNE,peer_named,nuclear developer or fuel supplier; peer in the 15 Oct insider-cluster comparison,research/daily/2026-10-15.md
+2026-10-15,IMSR,OKLO,peer_named,nuclear developer or fuel supplier; peer in the 15 Oct insider-cluster comparison,research/daily/2026-10-15.md
+2026-10-15,IMSR,SMR,peer_named,nuclear developer or fuel supplier; peer in the 15 Oct insider-cluster comparison,research/daily/2026-10-15.md
+2026-10-15,IMSR,LEU,peer_named,nuclear developer or fuel supplier; peer in the 15 Oct insider-cluster comparison,research/daily/2026-10-15.md
+2026-10-15,MDA,RKLB,peer_named,space company; peer in the 15 Oct 13D comparison,research/daily/2026-10-15.md
+2026-10-15,MDA,PL,peer_named,space company; peer in the 15 Oct 13D comparison,research/daily/2026-10-15.md
+2026-10-15,MDA,ASTS,peer_named,space company; peer in the 15 Oct 13D comparison,research/daily/2026-10-15.md
+2026-10-16,SMTI,MDXG,merger,$33 cash plus 0.4735 MDXG per Sanara share; FTC Second Request received 15 Oct,https://www.sec.gov/Archives/edgar/data/714256/000121390026110053/0001213900-26-110053-index.htm
+2026-10-16,GPRO,co:Action Acquisitions LLC,merger,$1.14 cash (can be cut for working capital) plus 0.1 surviving share; outside date 31 Dec 2026,https://www.sec.gov/Archives/edgar/data/1500435/000150043526000064/0001500435-26-000064-index.htm
+2026-09-02,GPRO,co:Midtown Equities LLC,counterparty,equity commitment funding the buyer at closing,https://www.sec.gov/Archives/edgar/data/1500435/000162828026060181/gpro-20260901.htm
+2026-10-16,INSW,co:Bruton Limited,merger,about $370M for 4 VLCCs; 0.0519 INSW per Bruton share,https://www.sec.gov/Archives/edgar/data/1679049/000110465926116371/0001104659-26-116371-index.htm
+2026-10-16,co:Beretta Holding S.A.,RGR,holder_13d,partial tender at $44.80 completed; 9.93% rising to about 24.95%; proration about 38.45%,https://www.sec.gov/Archives/edgar/data/95029/000119380526001376/0001193805-26-001376-index.htm
+2026-10-16,LLY,TRXB,holder_13d,"Lilly holds 19.9% of TRex Bio (5,480,872 shares) with a board seat; TRB-051 partner",https://www.sec.gov/Archives/edgar/data/2139097/000005947826000095/0000059478-26-000095-index.htm
+2026-10-09,TRXB,JNJ,counterparty,drug-discovery partnership with Janssen (IPO prospectus),https://www.sec.gov/Archives/edgar/data/2139097/000119312526419203/project_dino_-_424b4.htm
+2026-10-16,NB,co:Traxys North America LLC,customer,15-year take-or-pay offtake of 50% of Elk Creek ferroniobium plus exclusive marketing of other products,https://www.sec.gov/Archives/edgar/data/1512228/000153949726002703/0001539497-26-002703-index.htm
+2026-10-16,TFC,CG,asset_deal,"Truist sells $7.7B of LightStream loans to Carlyle, signed 14 Oct",https://www.sec.gov/Archives/edgar/data/92230/000009223026000108/0000092230-26-000108-index.htm
+2026-10-16,VCTR,co:First Eagle,merger,Victory buys First Eagle from Genstar for about $2B in stock; vote 17 Nov,https://www.sec.gov/Archives/edgar/data/1570827/000110465926116412/0001104659-26-116412-index.htm
+2026-10-16,EFSI,JMSB,merger,2.00 JMSB shares per EFSI share; votes 19 Nov,https://www.sec.gov/Archives/edgar/data/880641/000110465926116463/0001104659-26-116463-index.htm
+2026-10-16,co:Holcim,CPAC,holder_13d,50.01% through Inversiones Aspi; tender for all shares pending,https://www.sec.gov/Archives/edgar/data/1221029/000121390026110161/0001213900-26-110161-index.htm
+2026-10-05,ALEC,co:Genentech,counterparty,"AL050 licence: $100M upfront, up to $1.17B in milestones",https://www.sec.gov/Archives/edgar/data/1653087/000119312526413090/alec-20260930.htm
+2026-09-08,fund:Northeast Industrial Partners (Bryan Ganz),BYRN,holder_13d,"founder, 9.6%; bought at $3.39 to $3.43 in July",https://www.sec.gov/Archives/edgar/data/1354866/000121465926011482/
+2026-10-16,SKYA,fund:FalconX/Solios (MNNC Capital),holder_13d,"9.9% (10,665,460 shares) per the Offer to Purchase ownership table",https://www.sec.gov/Archives/edgar/data/1737995/000093041326003076/c117899_ex-a1a.htm
+2026-10-16,PUSA,co:Autonomous Power Corporation,merger,reverse merger closed 1 Oct: 79.7M shares plus 55M earn-out shares made non-contingent,https://www.sec.gov/Archives/edgar/data/2009312/000149315226047462/ex99-2.htm
+2026-10-16,BLNK,DAIC,asset_deal,"Blink's $12.5M Envoy note converts into 2,166,667 CID HoldCo shares for BLNK holders",https://www.sec.gov/Archives/edgar/data/1429764/000149315226047342/0001493152-26-047342-index.htm
+2026-10-16,AIOK,TORO,spin_off,1 AIOK per 8 TORO on 8 Oct; Toro holds convertible preferred,https://www.sec.gov/Archives/edgar/data/2095591/000095015726001107/0000950157-26-001107-index.htm
+2026-10-19,fund:Red Apple Group / United Refining (Catsimatidis),DIBS,holder_13d,"7.8% after buying 449,500 at $4.07 on 15 Oct; average cost about $5.01",https://www.sec.gov/Archives/edgar/data/1600641/000110465926116935/0001104659-26-116935-index.htm
+2026-10-19,ELMT,BMM,counterparty,"Elmet bought 3.5M units at C$10.00 (C$35M), with a board seat; money only for the Springer tungsten complex",https://www.sec.gov/Archives/edgar/data/1732379/000155485526002139/ex991_1.htm
+2026-10-19,CURLF,ACB,merger,"hostile offer: 0.4013 Curaleaf + US$1.00 per Aurora share, capped at $6.00; expires 4 Dec",https://www.sec.gov/Archives/edgar/data/1756770/000175677026000130/curaleafchallengesaurora.htm
+2026-10-19,co:Merck KGaA,SLN,merger,"$20.00 cash per ADS, UK scheme; end date 30 Apr 2027",https://www.sec.gov/Archives/edgar/data/1479615/000119312526424695/d172259d8k.htm
+2026-10-19,CDNL,co:Hughes Brothers Construction,merger,"$357.5M, 60% cash / 40% stock at $27.21, earnout up to $162.5M",https://www.sec.gov/Archives/edgar/data/2079999/000119312526424737/cdnl-20261013.htm
+2026-10-19,fund:Opaleye Management,ACOG,holder_13d,"10% owner; keeps buying in the market (22,657 at $8.43 and 14,283 at $8.23 on 15-16 Oct)",https://www.sec.gov/Archives/edgar/data/1655923/000149315226047631/0001493152-26-047631-index.htm
+2026-10-19,co:Metaplanet,SLE,counterparty,"2,100 BTC + $2.5M for 44.86M shares at $3.00; holders approved",https://www.sec.gov/Archives/edgar/data/1621672/000143774926032881/ex_1027436.htm
+2026-10-20,XPOF,fund:Pleasant Lake Partners,holder_13d,"Fund 1 Investments: 4,170,610 shares (9.9%) plus swaps on 4,213,826 (9.98%); capped at 19.9% incl. derivatives by the 28 Sep letter and the 12 Oct rights plan",https://www.sec.gov/Archives/edgar/data/1802156/000092189526002831/0000921895-26-002831-index.htm
+2026-10-20,SSTI,co:Transom Capital,merger,Transom's SC TO-T: $8.00 cash plus a CVR up to $3.00 on FY2027 ShotSpotter and SafePointe revenue; expires 17 Nov,https://www.sec.gov/Archives/edgar/data/1351636/000114036126040176/ny20082824x1_exa1a.htm
+2026-10-20,DCOM,ESBS,merger,"Dime buys ES Bancshares for 720,000 shares plus $30.0M cash; close Q1 2027",https://www.sec.gov/Archives/edgar/data/846617/000110465926117199/tm2627821d1_8k.htm
+2026-10-20,HMH,BKR,holder_13d,"Baker Hughes Holdings: 15,945,826 Class A shares on exchange, registered for resale (S-1 333-299178, effective 20 Oct)",https://www.sec.gov/Archives/edgar/data/2021880/000119312526405527/d32439ds1.htm
+2026-10-20,HMH,co:Akastor,holder_13d,"Akastor ASA: 15,945,826 Class A shares on exchange, registered for resale (S-1 333-299178, effective 20 Oct)",https://www.sec.gov/Archives/edgar/data/2021880/000119312526405527/d32439ds1.htm
+2026-10-23,DFNS,fund:Esousa,counterparty,"equity line of 10M shares at 97.5% of the lowest 15-day VWAP, resale S-1 effective 22 Oct",https://www.sec.gov/Archives/edgar/data/1787518/999999999526003317/9999999995-26-003317-index.htm
+2026-10-23,TMCR,fund:Yorkville,counterparty,"$100M standby equity purchase agreement, 23.6M shares at 96% of market, F-1 effective 22 Oct",https://www.sec.gov/Archives/edgar/data/2087398/999999999526003319/9999999995-26-003319-index.htm
+2026-10-23,fund:Equinox Partners,SAMG,holder_13d,"about 10.7% of Class A, bought 15-22 Oct at $10.24-10.47; Item 4: undervalued",https://www.sec.gov/Archives/edgar/data/1549966/000101359426001082/0001013594-26-001082-index.htm
+2026-10-23,fund:James Russell Revocable Trust,ABEO,holder_13d,"6.1%, 13G to 13D; asks for independent directors and a leadership change",https://www.sec.gov/Archives/edgar/data/318306/000147793226006433/0001477932-26-006433-index.htm
+2026-10-23,RCAT,co:Steyr-Motors,merger,"EUR39.00 cash offer for all 5,251,261 Steyr shares; acceptance to 18 Dec 2026; 50% plus one minimum",https://www.sec.gov/Archives/edgar/data/748268/000149315226048228/form8-k.htm
+2026-10-23,ICE,MKTX,merger,$167.00 cash; vote 29 Oct; HSR early termination 21 Oct,https://www.sec.gov/Archives/edgar/data/1278021/000119312526430472/d150415d8k.htm
+2026-10-23,ZYME,co:Roche,counterparty,"ZW209 licence: $55M upfront, $40M at Phase 1b, up to $718M milestones",https://www.sec.gov/Archives/edgar/data/1937653/000193765326000055/zyme-20261022.htm
+2026-10-25,BORR,co:BW-Energy,customer,Prospector 5 contracted to BW Energy offshore Gabon; rig sank 24 Oct,https://www.sec.gov/Archives/edgar/data/1715497/000114036126040699/ef20084379_ex99-1.htm
+2026-10-26,co:Anthropic,AMZN,holder_13d,"Amazon will hold more than 5% of Anthropic capital stock (S-1, 26 Oct); at least $110bn compute commitment",https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm
+2026-10-26,co:Anthropic,GOOGL,holder_13d,"Google will hold more than 5% of Anthropic capital stock (S-1, 26 Oct); at least $114.5bn compute commitment",https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm
+2026-10-26,SGRY,co:HealthSpan Partners,merger,$23.50 cash via Spyglass Topco; Bon Secours Mercy Health guarantor; Bain ~39% rolls,https://www.sec.gov/Archives/edgar/data/1638833/000110465926118643/tm2628254d1_8k.htm
+2026-10-26,fund:Global Value Investment Corp,CPSH,holder_13d,"6.46%, bought 7-23 Oct at ~$3.47; Item 4 lists sale or merger",https://www.sec.gov/Archives/edgar/data/814676/000156986626000006/0001569866-26-000006-index.htm
+2026-10-26,fund:Saba Capital,LEO,holder_13d,"about 10.5%, buying at an 8-10% NAV discount",https://www.sec.gov/Archives/edgar/data/818972/000151028126000377/0001510281-26-000377-index.htm
+2026-10-26,AAL,AZUL,holder_13d,American Airlines 7.9% via a $100M warrant exercise on 20 Oct,https://www.sec.gov/Archives/edgar/data/1432364/000119312526431999/0001193125-26-431999-index.htm
+2026-10-26,MEDS,DVLT,counterparty,share recipient under MEDS's dilution LOI; DVLT filed Item 4.02 non-reliance the same day,https://www.sec.gov/Archives/edgar/data/2030763/000149315226048573/form8-k.htm
+2026-10-26,RRC,EQT,merger,"all-stock, 0.987 EQT per RRC share; close Q1 2027",https://www.sec.gov/Archives/edgar/data/315852/000119312526431025/d161989d8k.htm
+2026-10-28,LCII,co:Monomoy Capital Partners,merger,Unsolicited non-binding $101 cash proposal for LCI; board still backs the Patrick all-stock deal,https://www.sec.gov/Archives/edgar/data/763744/000076374426000094/a20261028pressrelease.htm
+2026-10-28,SKYA,fund:Bastion Trading (Wei Zhu),counterparty,"Tender support and settlement agreement: tenders everything, 3-year standstill; company to drop the 30% withholding",https://www.sec.gov/Archives/edgar/data/1737995/000149315226048827/ex10-1.htm
+2026-10-27,NKLR,co:MaloneBailey LLP,counterparty,Auditor engaged 23 Oct for FY2026 (also auditor Apr 2025 to Jan 2026),https://www.sec.gov/Archives/edgar/data/2067627/000114036126040902/ef20084402_8k.htm
+2026-10-16,NKLR,co:KPMG Accountants N.V.,counterparty,Auditor dismissed 9 Oct (effective 12 Oct); unremediated material weaknesses,https://www.sec.gov/Archives/edgar/data/2067627/000114036126039929/ef20083892_8k.htm
+2026-10-27,PUSA,fund:Aeromaris MAS LLC (Michael Sinensky),holder_13d,"Co-founder's vehicle, 11.6% after a 1M-share gift; about 18.9% of the vote",https://www.sec.gov/Archives/edgar/data/2009312/000110465926119272/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-10-27,MSGR,co:NHL,counterparty,Transfer Consent Agreement of 23 Oct: NHL consent needed to transfer Rangers ownership or location,https://www.sec.gov/Archives/edgar/data/1636519/000119312526434274/d178604d8k.htm
+2026-10-27,ENS,ULBI,merger,"EnerSys buying Ultralife: $16.00 cash tender, expires 3 Dec; HSR and UK NSIA conditions",https://www.sec.gov/Archives/edgar/data/1289308/000119312526434415/d143472d8k.htm
+2026-10-26,ARCC,MFIC,merger,Ares Capital buying MidCap Financial: $1.21 cash (from Ares Management) plus $9.67 of ARCC stock at the higher of NAV and price,https://www.sec.gov/Archives/edgar/data/1278752/000119312526432622/d115048d8k.htm
+2026-10-27,IBO,co:Zoar Limited,merger,Reverse merger; IBO holders keep 4.80%; vote 13 Nov,https://www.sec.gov/Archives/edgar/data/1834105/000149315226048594/formdefm14a.htm
+2026-10-27,IBO,DSS,holder_13d,"DSS holds 88.87%, supports the deal and may sell down to 51% before closing",https://www.sec.gov/Archives/edgar/data/1834105/000149315226048594/formdefm14a.htm
+2026-10-27,BWMN,co:Bernhard Capital Partners,merger,$43.00 cash; vote 4 Nov,https://www.sec.gov/Archives/edgar/data/1847590/000114036126040909/ef20084418_8k.htm
+2026-10-26,PULM,co:Eos Senolytix,merger,Reverse merger approved by holders 26 Oct,https://www.sec.gov/Archives/edgar/data/1574235/000149315226048644/form8-k.htm
+2026-10-27,HYFM,co:FEAC Agent lenders,counterparty,Debt swapped for 27.5M convertible preferred plus 27.5M $0.78 warrants,https://www.sec.gov/Archives/edgar/data/1695295/000143774926033664/hyfm20261027c_8k.htm
+2026-10-26,NPB,co:CMG Mortgage,asset_deal,CMG buys NPB's retail and consumer-direct origination channels; 0.15% of originations to 31 Dec 2028; completion by 30 Nov,https://www.sec.gov/Archives/edgar/data/1336706/000133670626000083/0001336706-26-000083-index.htm
+2026-10-26,CTEV,fund:Ares Management (ASOF funds),holder_13d,"10% owner bought 70,834 at $23.53-24.07 on 23 and 26 Oct; holds 1,933,939",https://www.sec.gov/Archives/edgar/data/1793229/000110465926119180/0001104659-26-119180-index.htm
+2026-09-22,CTEV,fund:GIC,holder_13d,13G/A at 0%: full exit by 22 Sep,https://www.sec.gov/Archives/edgar/data/1793229/000114036126038318/0001140361-26-038318-index.htm
+2026-10-27,TONX,fund:Kingsway Capital (Manuel Stotz),holder_13d,21.96%; open letter asking for larger buybacks at a 44% discount to treasury value,https://www.sec.gov/Archives/edgar/data/1566610/000149315226048639/0001493152-26-048639-index.htm
+2026-10-27,RRGB,fund:JCP Investment Management,holder_13d,"10.3%; left the board 23 Oct, group ended 27 Oct",https://www.sec.gov/Archives/edgar/data/1171759/000092189526002859/0000921895-26-002859-index.htm
+2026-10-27,RRGB,fund:Jumana Capital Investments,holder_13d,9.3%; left the board 23 Oct,https://www.sec.gov/Archives/edgar/data/1171759/000092189526002859/0000921895-26-002859-index.htm
+2026-10-20,EYPT,fund:Tang Capital Management,holder_13d,9.6% (13G) after the LUCIA Phase 3 failure; cash about 3.8x market value,https://www.sec.gov/Archives/edgar/data/1314102/000121465926013297/0001214659-26-013297-index.htm
+2026-10-20,DAIO,fund:Red Oak Partners,holder_13d,11.2% via the $2.68 placement plus convertible debentures,https://www.sec.gov/Archives/edgar/data/351998/000121465926013288/0001214659-26-013288-index.htm
+2026-10-09,DAIC,BLNK,counterparty,"Blink holds the $12.5M Envoy note convertible into up to 2,166,667 DAIC shares",https://www.sec.gov/Archives/edgar/data/2033770/000121390026109108/0001213900-26-109108-index.htm
+2026-10-27,LYCA,fund:Venrock Healthcare Capital Partners,holder_13d,"10% owner: 1,944,444 in the IPO at $18 plus 100,996 bought at $25.68-26.97",https://www.sec.gov/Archives/edgar/data/1806540/000123191926001503/0001231919-26-001503-index.htm
+2026-10-27,NXTC,fund:ADAR1 Capital Management,holder_13d,"10% owner bought 10,851 at $4.83-5.10 (same holder as TENX and INM)",https://www.sec.gov/Archives/edgar/data/1661059/000194027226000029/0001940272-26-000029-index.htm
+2026-10-27,WORX,fund:Iroquois,counterparty,Iroquois funds hold about 6.0M of the 8.25M resale shares registered,https://www.sec.gov/Archives/edgar/data/1674227/000121390026112748/ea0309801-424b3_scworx.htm
+2026-10-27,WORX,fund:C/M Capital Master Fund,counterparty,"Sept placement holder (50,000)",https://www.sec.gov/Archives/edgar/data/1674227/000121390026112748/ea0309801-424b3_scworx.htm
+2026-10-27,EDVA,fund:C/M Capital Master Fund,counterparty,"Equity line, $29.8M remaining",https://www.sec.gov/Archives/edgar/data/1553788/000173112226001378/e8016_s-1.htm
+2026-10-27,NIVF,fund:White Lion Capital,counterparty,$100M equity line and convertible notes,https://www.sec.gov/Archives/edgar/data/1981662/000121390026112724/ea0309599-f3_newgenivf.htm
+2026-10-26,GOVX,co:Bowery Consulting Group,counterparty,$1M revolver lender; named 3 of 5 directors,https://www.sec.gov/Archives/edgar/data/832489/000143774926033566/govx20261026_8k.htm
+2026-10-26,GOVX,GRDX,shared_director,Bowery nominee Manpreet Uppal sits on both boards,https://www.sec.gov/Archives/edgar/data/832489/000143774926033566/govx20261026_8k.htm
+2026-10-26,GOVX,BRTX,shared_director,Bowery nominee Steven Brown (BRTX chair) joins GOVX,https://www.sec.gov/Archives/edgar/data/832489/000143774926033566/govx20261026_8k.htm
+2026-10-27,AIR,co:MRO Holdings,merger,"AAR buys 65% at a $4.0B enterprise value; about $780M of AAR stock to MRO holders, locked up in thirds",https://www.sec.gov/Archives/edgar/data/1750/000110465926118987/tm2628131d1_ex99-1.htm
+2026-10-27,CABR,fund:Caring Investments LP,counterparty,Sole Series B buyer; 24.5M-share resale,https://www.sec.gov/Archives/edgar/data/2020737/000149315226048740/forms-1.htm
+2026-07-23,ARTV,fund:RA Capital Management,holder_13d,"18,415,956 shares (37.9%) plus 2,170,138 pre-funded warrants; board seat; $100.0M bought in the May offering at $11.52",https://www.sec.gov/Archives/edgar/data/1817241/000134682426000203/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-05-28,ARTV,co:GC Corp (GC Cell),holder_13d,"5,999,703 shares (12.3%); $16.5M bought at $11.52; also the AlloNK licensor",https://www.sec.gov/Archives/edgar/data/1817241/000193138226000009/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-05-18,ARTV,fund:Viking Global Investors,holder_13d,"13G, 2,604,166 shares (5.3%)",https://www.sec.gov/Archives/edgar/data/1817241/000090514826002511/xslSCHEDULE_13G_X02/primary_doc.xml
+2026-08-14,ARTV,fund:Venrock Healthcare Capital Partners,holder_13d,"13G/A, 2,043,596 shares",https://www.sec.gov/Archives/edgar/data/1817241/000123191926000930/xslSCHEDULE_13G_X02/primary_doc.xml
+2026-10-27,ARTV,co:Leerink Partners,counterparty,"Strategic-alternatives adviser (merger, sale or licence of assets, or dissolution and liquidation)",https://www.sec.gov/Archives/edgar/data/1817241/000119312526432806/d102135dex991.htm
+2026-03-10,ARTV,NKTX,peer_named,"Named competitor in Artiva's 10-K (allogeneic NK, CAR-NK, CAR-T)",https://www.sec.gov/Archives/edgar/data/1817241/000119312526100135/artv-20251231.htm
+2026-03-10,ARTV,CABA,peer_named,"Named competitor in Artiva's 10-K (allogeneic NK, CAR-NK, CAR-T)",https://www.sec.gov/Archives/edgar/data/1817241/000119312526100135/artv-20251231.htm
+2026-03-10,ARTV,KYTX,peer_named,"Named competitor in Artiva's 10-K (allogeneic NK, CAR-NK, CAR-T)",https://www.sec.gov/Archives/edgar/data/1817241/000119312526100135/artv-20251231.htm
+2026-03-10,ARTV,FATE,peer_named,"Named competitor in Artiva's 10-K (allogeneic NK, CAR-NK, CAR-T)",https://www.sec.gov/Archives/edgar/data/1817241/000119312526100135/artv-20251231.htm
+2026-03-10,ARTV,ALLO,peer_named,"Named competitor in Artiva's 10-K (allogeneic NK, CAR-NK, CAR-T)",https://www.sec.gov/Archives/edgar/data/1817241/000119312526100135/artv-20251231.htm
+2026-03-10,ARTV,SANA,peer_named,"Named competitor in Artiva's 10-K (allogeneic NK, CAR-NK, CAR-T)",https://www.sec.gov/Archives/edgar/data/1817241/000119312526100135/artv-20251231.htm
+2026-03-10,ARTV,IBRX,peer_named,"Named competitor in Artiva's 10-K (allogeneic NK, CAR-NK, CAR-T)",https://www.sec.gov/Archives/edgar/data/1817241/000119312526100135/artv-20251231.htm
+2026-11-01,SEER,NAUT,peer_named,Proteomics peer; SEER is the control on public AVOID #7 (NAUT),https://www.sec.gov/Archives/edgar/data/1808805/000180880526000052/naut-20260930.htm
+2026-11-01,SEER,QSI,peer_named,"Proteomics tools peer; ~1x cash at its July low, then re-rated",https://www.sec.gov/Archives/edgar/data/1816431/000181643126000056/qsi-20260630.htm
+2026-11-01,SEER,LAB,peer_named,Proteomics peer; discount widened after its reverse merger,https://www.sec.gov/Archives/edgar/data/1162194/000119312526335103/lab-20260630.htm
+2026-11-01,LEE,co:Quint Digital,holder_13d,14.38%; 10b5-1 buying plan adopted 29 Oct,https://www.sec.gov/Archives/edgar/data/58361/000201162026000006/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-01,VTEX,co:SoftBank,holder_13d,42.9% holder selling in the open market,https://www.sec.gov/Archives/edgar/data/1793663/000149315226049499/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-01,SEER,fund:Radoff-JEC Group,holder_13d,7.7%; $2.55 cash plus CVR bid rejected 29 Oct,https://www.sec.gov/Archives/edgar/data/1726445/000119312526437906/d178905dex991.htm
+2026-11-01,LEE,BRK.B,counterparty,"BH Finance (Berkshire affiliate) term loan, $454.7M to 2045",https://www.sec.gov/Archives/edgar/data/58361/000005836126000060/lee-20260628.htm
+2026-11-01,IPW,fund:ATW Digital Asset Opportunities XIV,counterparty,Series A floating-price convertible lender; sole resale seller,https://www.sec.gov/Archives/edgar/data/1830072/000168316826008203/ipower_s1a1.htm
+2026-11-01,VREX,TDY,merger,Teledyne $18.90 cash; holders approved 28 Oct,https://www.sec.gov/Archives/edgar/data/1681622/000110465926093349/tm2622593d1_8k.htm
+2026-11-01,PTHS,LGND,counterparty,Ligand among the Series B convertible-preferred PIPE buyers,https://www.sec.gov/Archives/edgar/data/1919246/000110465926120457/tm2628523d1_8k.htm
+2026-11-01,TCBK,FHB,merger,First Hawaiian merger approved by TCBK holders 29 Oct,https://www.sec.gov/Archives/edgar/data/356171/000035617126000119/tcbk-20261029.htm
+2026-11-04,ACB,OGI,merger,"Organigram arrangement, C$3.75 + 3.0431 OGI per share in practice; boards unanimous (3 Nov)",https://www.sec.gov/Archives/edgar/data/1683541/000110465926122357/tm2628851d1_ex99-1.htm
+2026-11-04,ACB,CURLF,counterparty,"Curaleaf hostile bid 0.4013 share + US$1.00, expires 4 Dec",https://www.sec.gov/Archives/edgar/data/1683541/000110465926113908/tm2623363d19_ex99-1.htm
+2026-11-04,SEER,fund:BML Investment Partners,holder_13d,"4.7%, urges board to reconsider the bids",https://www.sec.gov/Archives/edgar/data/1373604/000137360426000071/seerletter10-3026.htm
+2026-11-04,DIN,fund:Arkhouse Management,holder_13d,"4.3%, $39 cash proposal rejected",https://www.sec.gov/Archives/edgar/data/49754/000121390026115110/primary_doc.xml
+2026-11-04,EVGO,co:LS Power,holder_13d,"56.8%, $2.00 take-private proposal",https://www.sec.gov/Archives/edgar/data/1821159/000110465926120924/primary_doc.xml
+2026-11-04,IMXI,WU,merger,$16 cash; outside date 10 Nov; California approval suspended,https://www.sec.gov/Archives/edgar/data/1683695/000114036126041709/ef20084808_8k.htm
+2026-11-04,XRPN,co:Cantor,counterparty,"equity line, 97% of VWAP, effective 30 Oct",https://www.sec.gov/Archives/edgar/data/2092592/000162828026068590/evernorth-424b3.htm
+2026-11-04,GRRR,fund:Lind Fund III,holder_13d,9.99%: floating-note holder,https://www.sec.gov/Archives/edgar/data/1903145/000121390026114094/ea0310294-6k_gorilla.htm
+2026-11-04,NAUT,fund:Perceptive Advisors,holder_13d,"selling in the open market, below 5%",https://www.sec.gov/Archives/edgar/data/1808805/000119312526445289/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-04,PTC,co:Schneider Electric,merger,$205 cash,https://www.sec.gov/Archives/edgar/data/857005/000114036126041824/ny20084401x1_prem14a.htm
+2026-11-05,VVR,fund:Saba Capital,holder_13d,"5.18%, $23.06M bought in the open market 4 Sep-3 Nov; aims include buybacks, tenders, liquidation",https://www.sec.gov/Archives/edgar/data/1059386/000106299326005733/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-04,HELE,SPB,counterparty,"Empower Brands (SPB and Oaktree) $37 cash proposal, ~4.5% stake; board rejected",https://www.sec.gov/Archives/edgar/data/109177/000095010326016905/dp256289_ex9901.htm
+2026-11-04,MNRO,IEP,holder_13d,"Icahn Enterprises 16.92% (13D, Oct 2025); rights plan extended to 1 Nov 2027",https://www.sec.gov/Archives/edgar/data/876427/000153949725002871/xslSCHEDULE_13D_X01/primary_doc.xml
+2026-11-04,LFCR,fund:Webster Equity Partners,merger,$6.28 cash plus CVR; HSR early termination 4 Nov,https://www.sec.gov/Archives/edgar/data/1005286/000114036126037767/ef20082009_8k.htm
+2026-11-04,MDA,co:CSG (Czechoslovak Group),holder_13d,9.5% plus a cash-settled swap from 3 Nov; bank may hedge by buying to 31 Aug 2027,https://www.sec.gov/Archives/edgar/data/1857047/000121390026115918/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-04,HMH,BKR,counterparty,"Baker Hughes and Akastor: resale of up to 31,891,652 Class B shares registered",https://www.sec.gov/Archives/edgar/data/2021880/000162828026070117/a424b3.htm
+2026-11-05,CRMT,fund:Silver Point Finance,counterparty,lender: waiver and liquidity relief extended to 9 Nov,https://www.sec.gov/Archives/edgar/data/799850/000117184326007147/f8k_110526.htm
+2026-11-04,SHLS,ARRY,merger,"1.6931 ARRY per SHLS, all stock; outside date 4 May 2027",https://www.sec.gov/Archives/edgar/data/1831651/000119312526446356/d130123d8k.htm
+2026-11-06,CVI,IEP,holder_13d,controlling holder; pulled its $250M secondary on 3 Nov,https://www.sec.gov/Archives/edgar/data/1376139/000119312526450036/d169461dex992.htm
+2026-11-06,ENHA,co:DEAG,counterparty,"related-party exchange: ~77% of DEAG for 10,970,230 new ENHA shares",https://www.sec.gov/Archives/edgar/data/1956439/000162828026070679/apadu-20261104.htm
+2026-11-06,PODC,LVO,counterparty,majority parent; PodcastOne guarantees LiveOne's debentures under forbearance,https://www.sec.gov/Archives/edgar/data/1940177/000121390026116003/ea0310880-8k_podcast.htm
+2026-11-06,DAN,ETN,merger,Reverse Morris Trust for Dana Mobility; vote 7 Dec,https://www.sec.gov/Archives/edgar/data/26780/000119312526449892/d122510ddefm14a.htm
+2026-11-06,NWE,BKH,merger,0.98 BKH per NWE; Montana regulator before 12 Nov,https://www.sec.gov/Archives/edgar/data/1993004/000199300426000060/ex991pressreleaseq32026.htm
+2026-11-06,MAX,WTM,holder_13d,"White Mountains 24.3% after a Rule 144 sale of 5,500,391 shares at $13.90",https://www.sec.gov/Archives/edgar/data/1818383/000095015726001220/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-06,UP,DAL,counterparty,Delta 36.2% holder adds a $100M revolver,https://www.sec.gov/Archives/edgar/data/1819516/000168316826008357/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-06,NNDM,SSYS,counterparty,Markforged sale for $42.5M,https://www.sec.gov/Archives/edgar/data/1643303/000119312526449867/nndm-ex99_1.htm
+2026-11-09,CCAP,co:Sun Life,counterparty,adviser's parent; up to $25M open-market buys via 10b5-1 alongside CCAP's $50M buyback,https://www.sec.gov/Archives/edgar/data/1633336/000119312526453594/ccap-ex99_1.htm
+2026-11-06,XYF,co:Mangrove Coast Investment,merger,non-binding $6.03/ADS go-private; ~93.45% of votes,https://www.sec.gov/Archives/edgar/data/1725033/000110465926123554/tm2629201d1_ex99-1.htm
+2026-11-06,co:Slim family (Control Empresarial / Fundacion Carlos Slim / Fundacion Telmex),BAK,holder_13d,6.5% of Class A pref; open-market buys 7 Oct-5 Nov at $1.10-1.84/ADS,https://www.sec.gov/Archives/edgar/data/1071438/000092189526002956/0000921895-26-002956-index.htm
+2026-11-09,fund:DGB Investment (Doug Bergeron),ETD,holder_13d,5.1% group; slate won 3 seats at the 4 Nov AGM,https://www.sec.gov/Archives/edgar/data/896156/000092189526002982/0000921895-26-002982-index.htm
+2026-11-09,person:Leonard M. Tannenbaum,AFCG,holder_13d,32.6%; open-market buys Sep-Nov 2026 plus issuer buyback,https://www.sec.gov/Archives/edgar/data/1822523/000182912626012156/0001829126-26-012156-index.htm
+2026-11-09,person:Leonard M. Tannenbaum,SUNS,holder_13d,28.5%; open-market buys since 31 Dec 2025,https://www.sec.gov/Archives/edgar/data/2012706/000182912626012158/0001829126-26-012158-index.htm
+2026-11-08,HRTX,CRMD,asset_deal,"$145.0M cash + 14,583,333 CRMD shares + up to $55M earn-outs",https://www.sec.gov/Archives/edgar/data/818033/000119312526452672/hrtx-20261108.htm
+2026-11-09,DDI,co:DoubleU Games,merger,67.05% holder; signed tender $16.25/ADS,https://www.sec.gov/Archives/edgar/data/1799567/000119312526453838/d112557dex992.htm
+2026-11-09,EDSA,co:Kyorin Pharmaceutical,counterparty,Japan licence; $12M upfront,https://www.sec.gov/Archives/edgar/data/1540159/000117184326007242/f8k_110926.htm
+2026-11-06,ABEO,co:Ellodi Pharmaceuticals,asset_deal,"APT-1011 for 4,494,383 shares ($20M); unlock in thirds at 6/12/18 months",https://www.sec.gov/Archives/edgar/data/318306/000149315226050606/form8-k.htm
+2026-11-09,KBR,TZIC,spin_off,at least 80.1% of Mission Technology Solutions; distribution expected 2027,https://www.sec.gov/Archives/edgar/data/2101664/000114036126042809/ny20061458x9_ex99-1.htm
+2026-11-09,ELMT,co:Defense Logistics Agency,awarded_by,"SP8000-26-D-0029 tungsten offtake: $161.9M initially funded, in backlog at 2 Oct",https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm
+2026-11-11,AMRC,IMSR,customer,IMSR selected as advanced nuclear technology supplier for Ameresco's Aberdeen Proving Ground project,https://www.sec.gov/Archives/edgar/data/2019804/000201980426000033/tmb-ex99d1.htm
+2026-11-11,NVTS,MX,holder_13d,"Navitas bought 1,461,988 MX shares at $3.42 in Sept 2026 (placement; technology partner)",https://www.sec.gov/Archives/edgar/data/1325702/000119312526449981/mx-20260930.htm
+2026-11-11,ENGH,MNDO,merger,"Enghouse buying MIND CTI at $1.30 cash, signed 10 Nov",https://www.sec.gov/Archives/edgar/data/1119083/000117891326005115/zk2636378.htm
+2026-11-11,SCR,GFR,merger,Strathcona arrangement: C$11.00 cash or 0.25 Strathcona share per Greenfire share; meeting 12 Jan 2027,https://www.sec.gov/Archives/edgar/data/1966287/000119312526455883/primary_doc.xml
+2026-11-11,ISO,JAGU,holder_13d,"IsoEnergy 16.1% holder, buying 588,845 shares from Sachem Cove funds",https://www.sec.gov/Archives/edgar/data/2039273/000110465926125421/0001104659-26-125421-index.htm
+2026-11-11,GPUS,PMAX,holder_13d,Hyperscale Data / Ault Lending 13D: 21.6% of Class A plus Class C convertibles,https://www.sec.gov/Archives/edgar/data/2012096/000092189526003015/0000921895-26-003015-index.htm
+2026-11-11,GPUS,MEDS,counterparty,"Ault Lending holds a convertible note into 501,204 MEDS shares (13G)",https://www.sec.gov/Archives/edgar/data/2030763/000121465926013939/primary_doc.xml
+2026-11-11,AROC,HIVOLT,asset_deal,"Archrock buying private HiVolt Energy Holdings for $415M, close Q1 2027",https://www.sec.gov/Archives/edgar/data/1389050/000110465926125218/tm2629454d1_8k.htm
+2026-11-11,ICMB,BCIC,merger,"BCIC to acquire ICMB for 90% of ICMB NAV in BCIC shares at NAV (capped at 19.99%) plus cash; signed 11 Nov 2026, close expected Q1 2027",https://www.sec.gov/Archives/edgar/data/1372807/000119312526457103/d182548d8k.htm
+2026-11-11,ICMB,fund:Investcorp BDC Holdings,holder_13d,"key stockholder agreement with BCIC (voting support, transfer restriction, standstill); key holders total about 41% of ICMB",https://www.sec.gov/Archives/edgar/data/1372807/000119312526457103/d182548d8k.htm
+2026-11-12,SKYA,fund:SOL Markets,counterparty,"tendering 2,157,900 shares and 3,955,293 strategic warrants into the $3.00 offer (Amendment No. 6)",https://www.sec.gov/Archives/edgar/data/1737995/000149315226051201/formsctoia.htm
+2026-11-13,NVDA,TSM,customer,NVDA uses TSMC as a foundry for its wafers (10-K),https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm
+2026-11-13,NVDA,MU,customer,NVDA buys memory from Micron (10-K),https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm
+2026-11-13,GCTS,fund:Indigo,counterparty,floating-price convertible notes at 90% of the lowest 3-day VWAP (Q3 10-Q),https://www.sec.gov/Archives/edgar/data/1851961/000119312526458474/gcts-20260930.htm
+2026-11-13,GCTS,fund:Obsidian,counterparty,floating-price convertible notes at 95% of the reference price (Q3 10-Q),https://www.sec.gov/Archives/edgar/data/1851961/000119312526458474/gcts-20260930.htm
+2026-11-17,ARCT,fund:Meiji,counterparty,"Meiji bought 2,466,395 shares for $50.0M at an 80% premium; license by 31 May 2027",https://www.sec.gov/Archives/edgar/data/1768224/000119380526001485/e665891_8k-arct.htm
+2026-11-17,FUN,fund:H Partners,holder_13d,"7.2% (7.4M shares) bought 6-16 Nov; board seat, standstill to the 2027 AGM",https://www.sec.gov/Archives/edgar/data/1364412/000091957426008157/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-17,TE,fund:Encompass,holder_13d,19.99% blocker; convertible preferred holder,https://www.sec.gov/Archives/edgar/data/1992243/000092189526003078/primary_doc.xml
+2026-11-19,TRIP,fund:Pale Fire Capital,holder_13d,"7.4% (8,760,345 shares, ~$65.7M) bought 28 Sep-18 Nov; no plans",https://www.sec.gov/Archives/edgar/data/1526520/000092189526003216/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-19,DOLE,fund:Pale Fire Capital,holder_13d,Pale Fire 13D at Dole (T013; expired 16 Nov with no Item 4 change),research/daily/2026-10-23.md
+2026-11-20,KNOP,fund:KNOT,holder_13d,"Sponsor KNOT (Knutsen NYK) 44.3%; bought Astaris's 2,789,070 units at $12.50 on 20 Nov",https://www.sec.gov/Archives/edgar/data/1564180/000110465926130660/primary_doc.xml
+2026-11-20,KNOP,fund:Astaris,counterparty,Activist Astaris sold its whole block to the sponsor at $12.50 with a 24-month standstill,https://www.sec.gov/Archives/edgar/data/1564180/000091957426008224/primary_doc.xml
+2026-11-20,DXYZ,fund:Saba Capital,holder_13d,"Saba 7.58% ($96.2M), first 13D at DXYZ; discount to NAV, open or closed end, liquidation timing",https://www.sec.gov/Archives/edgar/data/1843974/000106299326006212/primary_doc.xml
+2026-11-19,XYF,fund:Mangrove,holder_13d,"Mangrove (93.45% of votes, CEO-affiliated) proposed $6.03 per ADS; special committee formed 19 Nov",https://www.sec.gov/Archives/edgar/data/1725033/000110465926129959/tm2630265d1_6k.htm
+2026-11-23,MNTS,fund:OA3 (Burkle),holder_13d,"Burkle's OA3 10.6% (group 12.9%), first 13D, wants more shares; refused a $1.86 ATM block",https://www.sec.gov/Archives/edgar/data/1781162/000090514826005136/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-24,ZONE,fund:Jacob Field,holder_13d,"Jacob Field (energy family office) 9.48%, first 13D; may propose deals, board seats or an offer",https://www.sec.gov/Archives/edgar/data/1956741/000121390026123820/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-24,VLN,fund:Value Base,holder_13d,"Value Base 21.84% with a board seat, bought 2.16M more 12-20 Nov; capped at 24.99%",https://www.sec.gov/Archives/edgar/data/1863006/000117891326005334/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-25,RMIX,fund:David Rees-Jones,holder_13d,"Director's trust 5.3%, bought 200,000 shares 17-19 Nov at $5.83-6.91 (part of an 8-insider cluster)",https://www.sec.gov/Archives/edgar/data/2094433/000119312526476713/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-25,OTLY,fund:Platin (Olivier Goudet),holder_13d,22.3% with convertibles and a swap; bought 1.55M ADS at $12.39-13.01 on 23-24 Nov; switched from 13G,https://www.sec.gov/Archives/edgar/data/1843586/000110465926132204/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-11-25,OTLY,fund:Nativus (Verlinvest),holder_13d,"Nativus 42.6%; $4.13 per ADS cash tender, board says reject; expires 21 Dec",https://www.sec.gov/Archives/edgar/data/1843586/000110465926130588/tm2629659d2_ex99-a5a.htm
+2026-11-25,AFYA,YDUQS (B3: YDUQ3),merger,6.408347 new Yduqs shares per Afya share; B3-only listing after closing; CADE approval needed,https://www.sec.gov/Archives/edgar/data/1771007/000129281426004684/ex99-1.htm
+2026-11-25,PERI,AFFLE,merger,Affle pays $11.70 cash per share; vote 31 Dec; go-shop to about 11 Dec,https://www.sec.gov/Archives/edgar/data/1338940/000117891326005370/exhibit_99-1.htm
+2026-11-25,MNTS,fund:OA3 (Burkle),counterparty,10% rights plan adopted 24 Nov; the Burkle group is grandfathered but blocked from buying more,https://www.sec.gov/Archives/edgar/data/1781162/000114036126045751/ef20086617_8k.htm
+2026-12-01,KNOP,fund:683 Capital,holder_13d,11.8% group; nominated two directors for the 22 Dec 2026 meeting,https://www.sec.gov/Archives/edgar/data/1564180/000108514626000958/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-12-01,OPEN,co:Virtu Americas,counterparty,Sales agent on the $300M at-the-market programme of 27 Nov 2026,https://www.sec.gov/Archives/edgar/data/1801169/000114036126045877/ef20086554_8-k.htm
+2026-12-01,TRIP,fund:Pale Fire,holder_13d,8.7% holder; 10% rights plan adopted 30 Nov 2026,https://www.sec.gov/Archives/edgar/data/1526520/000119380526001529
+2026-11-30,MEDS,co:Axe Compute,counterparty,"convertible note of $1,363,672 issued 11 Sep 2026; conversion above the Nasdaq cap approved by written consent 19 Oct",https://www.sec.gov/Archives/edgar/data/2030763/000149315226054704/formprer14c.htm
+2026-11-06,GPRE,co:Fluid Quip Technologies,subsidiary,majority-owned subsidiary the board approved selling (6 Nov),https://www.sec.gov/Archives/edgar/data/1309402/000162828026076129/gpre-20261106.htm
+2026-12-08,LOMA,co:InterCement Participacoes,holder_13d,"indirect controller, 52.14% of votes; creditor-owned since Apr 2026; sale procedure to 30 Sep 2028",https://www.sec.gov/Archives/edgar/data/1711375/000171137526000023/a5lnhr-cambiodecontrolen.htm
+2026-12-08,CLBT,fund:Pertento Partners,holder_13d,5.4%; asks for a sale review,https://www.sec.gov/Archives/edgar/data/1854587/000091957426008372/primary_doc.xml
+2026-12-08,BRSP,fund:Cottonwood,holder_13d,9.0%; nominated five directors for 2027,https://www.sec.gov/Archives/edgar/data/1717547/000092189526003299/primary_doc.xml
+2026-12-08,RYAM,fund:Condire Management,holder_13d,9.4%; board observer on the strategic review,https://www.sec.gov/Archives/edgar/data/1597672/000110465926135349/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-12-08,LOMA,person:Marcos Mindlin,counterparty,"director; bought 345,917 ADS 3-4 Dec; right of first offer on the controller's sale",https://www.sec.gov/Archives/edgar/data/1711375/000171137526000030/loma-20251231.htm
+2026-12-08,CHRN,APLD,subsidiary,Applied Digital holds about 95.7% of the votes; 38.6M shares in the resale,https://www.sec.gov/Archives/edgar/data/1549084/000149315226055462/forms-3.htm
+2026-12-08,ABTC,HUT,subsidiary,"Hut 8 holds the Class B (about 63%, arith); bought ABTC's hosting sites",https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm
+2026-12-08,CODX,fund:J.J. Astor,counterparty,lender: convertible notes at 90% of the lowest VWAP; 39.6M resale shares,https://www.sec.gov/Archives/edgar/data/1692415/000149315226055164/form424b3.htm
+2026-12-08,LAB,TRLN,merger,Treeline reverse merger completed 8 Dec; trades as TRLN from 9 Dec,https://www.sec.gov/Archives/edgar/data/1162194/000119312526490415/d11490dex991.htm
+2026-12-08,WHF,co:Macquarie,counterparty,"lender: up to $150M bridge, matures 1 Mar 2027, guaranteed by H.I.G.",https://www.sec.gov/Archives/edgar/data/1552198/000110465926135032/whf-20261201x8k.htm
+2026-12-08,KNOP,co:Eli Knutsen,asset_deal,"$114.5M dropdown from the sponsor, expected to close 30 Dec",https://www.sec.gov/Archives/edgar/data/1564180/000110465926134352/knop-ex99d1.htm
+2026-12-09,FCFS,RFX,merger,Chess Bidco (FirstCash) 675p cash scheme for Ramsdens; CMA Phase 1 to 22 Dec,https://www.sec.gov/Archives/edgar/data/840489/000084048926000108/fcfs12082026exhibit991.htm
+2026-12-09,FCFS,co:H&T Group,subsidiary,"FirstCash owns H&T, the UK pawnbroker",https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex99-1.htm
+2026-12-09,HAFN,TRMD,holder_13d,"Hafnia holds 20,356,061 TORM shares (19.81%) and distributes them to its holders; ex-date 18 Dec",https://www.sec.gov/Archives/edgar/data/1815779/000114036126047440/ef20087356_ex99-1.htm
+2026-12-09,fund:Stellex,TISI,holder_13d,Stellex 35.1% of Team Inc plus Tranche A warrants at $23.00,https://www.sec.gov/Archives/edgar/data/318833/000149315226036886/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-12-09,UEC,UROY,holder_13d,Uranium Energy 7.7% of Uranium Royalty (13D); resale S-1 locked to about 23 Jan,https://www.sec.gov/Archives/edgar/data/2143673/000149315226045386/forms-1.htm
+2026-12-10,fund:Equinox,SAMG,holder_13d,"Equinox 11.7%; 13D/A No.3 (9 Dec) turns activist on governance, pay, board and costs",https://www.sec.gov/Archives/edgar/data/938552/000101359426001259/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-12-10,fund:Saba Capital,EVF,holder_13d,Saba 5.86% first 13D; Item 4 covers timing of a potential liquidation,https://www.sec.gov/Archives/edgar/data/1070732/000106299326006464/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-12-10,co:APMH Invest,NE,holder_13d,APMH Invest bought $35.9M to get back to 20.01% (governance rights),https://www.sec.gov/Archives/edgar/data/1895262/000095010326019041/primary_doc.xml
+2026-12-10,fund:Sandlot Partners,NUS,merger,Sandlot Partners and founders take-private at $5.30 cash,https://www.sec.gov/Archives/edgar/data/1021561/000114036126047532/ef20087423_8k.htm
+2026-12-13,ARTV,co:Pinnacle Medicines,merger,reverse merger: Artiva holders keep about 2.2% plus about $240M of cash dividends and a CVR,https://www.sec.gov/Archives/edgar/data/1817241/000119312526493831/d521596d8k.htm
+2026-12-13,FSSL,FSCO,merger,"NAV-for-NAV fund merger, exchange ratio 2.54 from Sep NAVs",https://www.sec.gov/Archives/edgar/data/2065812/000110465926136262/
+2026-12-13,GRDX,fund:Sigma9 Capital,holder_13d,6.0% (13G 11 Dec); about 35.2% fully diluted after the share exchange,https://www.sec.gov/Archives/edgar/data/1604191/000110465926136652/xslSCHEDULE_13G_X02/primary_doc.xml
+2026-12-13,GRDX,co:1st American Nuclear (FANCO),counterparty,"GRDX paid $2,150,000 for a SAFE",https://www.sec.gov/Archives/edgar/data/1604191/000110465926133766/tm2631019d1_8k.htm
+2026-12-13,UTI,fund:Coliseum Capital,holder_13d,"Form 4: bought 1,547,546 shares for about $32.5M on 8-10 Dec; director by deputization; about 4.6%",https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/ownership.xml
+2026-12-13,XRN,co:TPG affiliate (medical office buyer),asset_deal,$1.2B sale of 179 medical office buildings; Phase 1 closing 29 Jan 2027,https://www.sec.gov/Archives/edgar/data/1533615/000162828026078520/xrn-20261211.htm
+2026-12-13,SUJA,fund:Paine Schwartz Partners,holder_13d,69.3%; may propose to buy the company; recommended a special committee,https://www.sec.gov/Archives/edgar/data/1934114/000114036126047761/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-12-13,ARTV,fund:RA Capital Management,counterparty,leads the Pinnacle Medicines PIPE (at least $145M) while holding about 37.9% of ARTV,https://www.sec.gov/Archives/edgar/data/1817241/000119312526493831/d521596dex991.htm
+2026-12-14,SPCE,co:Abu Dhabi Investment Office,counterparty,Abu Dhabi Investment Office: non-binding term sheet to assess spaceflight operations in Abu Dhabi,https://www.sec.gov/Archives/edgar/data/1706946/000170694626000138/spce-20261214.htm
+2026-12-15,SPWH,co:Great American Outdoors Group,counterparty,"Bass Pro/Cabela's parent: $3.05 cash tender, $15.0M reverse fee incl. an antitrust restraint",https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm
+2026-12-16,BRBS,HTB,merger,"HomeTrust buying Blue Ridge: 0.086 HTB share each; votes passed, close about 1 Jan 2027",https://www.sec.gov/Archives/edgar/data/842717/000119312526497623/brbs-20261215.htm
+2026-12-16,RYTM,AZN,merger,AstraZeneca buying Rhythm: $128 cash plus $14 CVR,https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/tm2631842d1_8k.htm
+2026-12-16,NVTS,XFAB,supplier,"Navitas to fund up to $100M at X-FAB Texas ($25M now, $75M on milestones)",https://www.sec.gov/Archives/edgar/data/1821769/000110465926137088/tm2631838d1_8k.htm
+2026-12-16,STI,XPON,customer,XPON selling assets to Solidion (STI) for $2.0M plus earnout,https://www.sec.gov/Archives/edgar/data/1894954/000190359626000456/ex99_2.htm
+2026-12-16,LFMD,MED,counterparty,Medifast collaboration; Medifast subsidiary Jason Pharmaceuticals bought LFMD stock under a purchase agreement (Q3 10-Q),https://www.sec.gov/Archives/edgar/data/948320/000149315226051463/form10-q.htm
