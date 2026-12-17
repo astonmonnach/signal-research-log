@@ -104,10 +104,10 @@ This is the textbook METHOD failure mode 1: the right node, found after the re-r
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05)); `longterm_research` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $19.93 (2026-12-16, ledger) · 1d +4.0%, 5d +10.3%, 20d +2.7% (market context, 2026-12-16)
-- **Since first found:** **+1.5%** (found 2026-09-25 via `s1_dod_contract` at $19.64). From the next open $19.23: +3.6% vs IWM -7.7% = **+11.3 pts** vs IWM; direction +1 → excess +11.3% (79 days)
+- **Latest price:** $21.73 (2026-12-17, ledger) · 1d +7.9%, 5d +24.3%, 20d +6.8% (market context, 2026-12-17)
+- **Since first found:** **+10.6%** (found 2026-09-25 via `s1_dod_contract` at $19.64). From the next open $19.23: +13.0% vs IWM -6.2% = **+19.2 pts** vs IWM; direction +1 → excess +19.2% (80 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: ELMT +10.3% 5d vs peer median -0.7%; peers didn't move with it. Peer groups: defence metals (4), SIC 3490 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** solo_move: ELMT +24.3% 5d vs peer median +4.7%; peers didn't move with it. Peer groups: defence metals (4), SIC 3490 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -150,8 +150,8 @@ Every [ledger](../ledger/LEDGER.md) row for ELMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-25 | `s1_dod_contract` | +1 | -10.2% | -0.5% | $26.4M | $19.64 | $19.23 | $19.93 | +1.5% | +3.6% | -7.7% | +11.3% | 79 | live |
-| 2026-10-05 | `longterm_research` | 0 | +12.7% | -3.8% | $29.1M | $21.29 | $21.63 | $19.93 | -6.4% | -7.9% | -9.0% |  | 71 | live |
-| 2026-11-10 | `longterm_research` | 0 | -0.6% | -11.9% | $10.6M | $19.38 | $20.29 | $19.93 | +2.8% | -1.8% | -8.6% |  | 35 | live |
-| 2026-11-24 | `share_registration` | -1 | -4.2% | -6.3% | $10.0M | $17.09 | $16.25 | $19.93 | +16.6% | +22.6% | -1.7% | -24.4% | 21 | live |
-| 2026-12-02 | `registration_effective` | -1 | +9.8% | -0.4% | $11.0M | $19.94 | $20.00 | $19.93 | -0.1% | -0.3% | -5.8% | -5.5% | 13 | live |
+| 2026-09-25 | `s1_dod_contract` | +1 | -10.2% | -0.5% | $26.4M | $19.64 | $19.23 | $21.73 | +10.6% | +13.0% | -6.2% | +19.2% | 80 | live |
+| 2026-10-05 | `longterm_research` | 0 | +12.7% | -3.8% | $29.1M | $21.29 | $21.63 | $21.73 | +2.0% | +0.4% | -7.6% |  | 72 | live |
+| 2026-11-10 | `longterm_research` | 0 | -0.6% | -11.9% | $10.6M | $19.38 | $20.29 | $21.73 | +12.1% | +7.1% | -7.1% |  | 36 | live |
+| 2026-11-24 | `share_registration` | -1 | -4.2% | -6.3% | $10.0M | $17.09 | $16.25 | $21.73 | +27.1% | +33.7% | -0.1% | -33.8% | 22 | live |
+| 2026-12-02 | `registration_effective` | -1 | +9.8% | -0.4% | $11.0M | $19.94 | $20.00 | $21.73 | +8.9% | +8.6% | -4.3% | -13.0% | 14 | live |

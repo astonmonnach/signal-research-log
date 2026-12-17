@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `strategic_placement` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $2.19 (2026-12-16, ledger) · 1d -0.9%, 5d -18.1%, 20d -27.8% (market context, 2026-12-16)
-- **Since first found:** **-49.1%** (found 2026-10-20 via `strategic_placement` at $4.30). From the next open $4.33: -49.4% vs IWM -6.5% = **-42.9 pts** vs IWM; direction 0, tracked only (56 days)
-- **Peers / sympathy:** no flag (self 5d -18.1% vs peer median -10.1%). Peer groups: SIC 1000 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Latest price:** $2.34 (2026-12-17, ledger) · 1d +3.3%, 5d -0.6%, 20d -19.5% (market context, 2026-12-17)
+- **Since first found:** **-45.7%** (found 2026-10-20 via `strategic_placement` at $4.30). From the next open $4.33: -46.1% vs IWM -5.0% = **-41.0 pts** vs IWM; direction 0, tracked only (57 days)
+- **Peers / sympathy:** no flag (self 5d -0.6% vs peer median -2.9%). Peer groups: SIC 1000 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 22 Dec 2026: BMM: C$30M bought-deal placement at $3.00 expected to close (supply)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,7 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **BMM (watchlist):** C$30M bought deal at $3.00, closing about 22 Dec. Supply. ([triage](../watch/digests/2026-12-15-triage.md)) · Filings: `6-K` 15 Dec
+- **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **BMM (reader A, watchlist):** C$30M bought deal at $3.00 closes about 22 Dec. One-off supply. New register row. ([triage](../watch/digests/2026-12-16-triage.md)) · Research: Research: Wed 16 Dec 2026 (- **Watchlist:** KNOP's board letter for the 29 Dec vote; ACB's third proxy adviser for the 21 Dec deadline…) ([note](../research/daily/2026-12-16.md))
+- **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **BMM (watchlist):** C$30M bought deal at $3.00, closing about 22 Dec. Supply. ([triage](../watch/digests/2026-12-15-triage.md)) · Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1732379/000155485526002493/ex991_1.htm)) · Filings: `6-K` 15 Dec
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `6-K` 3 Dec
 - **[2026-12-04](../scans/2026-12-04.md#press-releases)**: Press: Blue Moon Reports Multiple Assays from Bulk Samples at Apex, Initial Positive Ore Sorting Results and… (PR Newswire, published Thu 3 Dec) ([release](https://www.prnewswire.com/news-releases/blue-moon-reports-multiple-assays-from-bulk-samples-at-apex-initial-positive-ore-sorting-results-and-provides-project-update-302957322.html))
 - **[2026-12-02](../scans/2026-12-02.md#press-releases)**: Press: Blue Moon Completes Sale of Blue Moon Norway to ACG Metals Limited and Sale of Nye Sulitjelma Gruver AS to… (PR Newswire) ([release](https://www.prnewswire.com/news-releases/blue-moon-completes-sale-of-blue-moon-norway-to-acg-metals-limited-and-sale-of-nye-sulitjelma-gruver-as-to-vms-explorations-as-302954691.html)) · Filings: `6-K` 2 Dec
@@ -49,4 +50,4 @@ Every [ledger](../ledger/LEDGER.md) row for BMM ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `strategic_placement` | 0 | -10.8% | +0.2% | $1.2M | $4.30 | $4.33 | $2.19 | -49.1% | -49.4% | -6.5% |  | 56 | live |
+| 2026-10-20 | `strategic_placement` | 0 | -10.8% | +0.2% | $1.2M | $4.30 | $4.33 | $2.34 | -45.7% | -46.1% | -5.0% |  | 57 | live |

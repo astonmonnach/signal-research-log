@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md))
-- **Latest price:** $32.17 (2026-12-16, ledger)
-- **Since first found:** **-13.1%** (found 2026-11-04 via `8k_tender_offer` at $37.04). From the next open $37.24: -13.6% vs IWM -8.8% = **-4.8 pts** vs IWM; direction 0, tracked only (41 days)
+- **Latest price:** $32.39 (2026-12-17, ledger)
+- **Since first found:** **-12.6%** (found 2026-11-04 via `8k_tender_offer` at $37.04). From the next open $37.24: -13.0% vs IWM -7.4% = **-5.7 pts** vs IWM; direction 0, tracked only (42 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -27,6 +27,6 @@ Every [ledger](../ledger/LEDGER.md) row for HELE ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_tender_offer` | 0 | +1.2% | +25.4% | $20.5M | $37.04 | $37.24 | $32.17 | -13.1% | -13.6% | -8.8% |  | 41 | live |
-| 2026-11-05 | `merger_arb` | 0 | +26.4% | +2.0% | $20.4M | $37.77 | $36.72 | $32.17 | -14.8% | -12.4% | -4.9% |  | 40 | live |
-| 2026-11-13 | `8k_tender_offer` | 0 | -1.5% | +0.3% | $20.2M | $37.32 | $37.32 | $32.17 | -13.8% | -13.8% | -6.3% |  | 30 | live |
+| 2026-11-04 | `8k_tender_offer` | 0 | +1.2% | +25.4% | $20.5M | $37.04 | $37.24 | $32.39 | -12.6% | -13.0% | -7.4% |  | 42 | live |
+| 2026-11-05 | `merger_arb` | 0 | +26.4% | +2.0% | $20.4M | $37.77 | $36.72 | $32.39 | -14.2% | -11.8% | -3.4% |  | 41 | live |
+| 2026-11-13 | `8k_tender_offer` | 0 | -1.5% | +0.3% | $20.2M | $37.32 | $37.32 | $32.39 | -13.2% | -13.2% | -4.8% |  | 31 | live |
